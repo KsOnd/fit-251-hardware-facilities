@@ -1,3 +1,6 @@
+build:
+	gcc trapezoid.c trapezoid_test.c -o trapezoid_test -lm
+
 clear:
 	rm -rf *.o *.a *_test
 
